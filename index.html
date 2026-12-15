@@ -314,7 +314,7 @@ img.game-icon{width:52px;height:52px;border-radius:12px;vertical-align:-12px;mar
 <main>
   <section class="hero wrap">
     <p class="kicker">An independent production company</p>
-    <video class="hero-logo" src="assets/mayde-logo-web.mp4" poster="assets/mayde-logo-poster.jpg" autoplay muted playsinline controls aria-label="Mayde Films logo animation"></video>
+    <video class="hero-logo" src="assets/mayde-logo-web.mp4" poster="assets/mayde-logo-poster.jpg" autoplay muted playsinline id="logo-video" title="Replay logo" style="cursor:pointer" aria-label="Mayde Films logo animation"></video>
     <h1>Mayde Films</h1>
     <div class="rule" aria-hidden="true"></div>
     <p class="lede">
@@ -368,5 +368,10 @@ img.game-icon{width:52px;height:52px;border-radius:12px;vertical-align:-12px;mar
     <p class="copyright">&copy; 2026 Mayde Films LLC. All rights reserved.</p>
   </div>
 </footer>
+<script>
+(function(){var v=document.getElementById('logo-video');if(!v)return;
+v.addEventListener('ended',function(){v.currentTime=Math.max(0,v.duration-0.05);v.pause();});
+v.addEventListener('click',function(){v.currentTime=0;v.play();});})();
+</script>
 </body>
 </html>
