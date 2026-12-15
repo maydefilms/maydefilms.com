@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="MaydeGames is the games label of Mayde Films LLC. Cipher Summit is a card battler for the CompTIA Security+ (SY0-801) exam: 300 original questions, fully offline, $4.99." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23161210'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23c9a45c' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+<title>MaydeGames — Mayde Films LLC</title>
+<style>
+/* Mayde Films LLC — company site */
+:root {
+  --bg: #161210;
+  --bg-2: #1d1713;
+  --surface: #231b15;
+  --surface-2: #2a2019;
+  --ink: #f2e9d8;
+  --ink-soft: #cbbc9e;
+  --muted: #a08d6f;
+  --brass: #c9a45c;
+  --brass-bright: #e6c887;
+  --line: rgba(201, 164, 92, 0.28);
+  --line-soft: rgba(201, 164, 92, 0.14);
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --max: 68rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1100px 520px at 50% -180px, rgba(201,164,92,0.13), transparent 65%),
+    linear-gradient(180deg, var(--bg-2), var(--bg) 340px);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--brass-bright); }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+/* ---------- header ---------- */
+.site-header {
+  border-bottom: 1px solid var(--line-soft);
+  background: rgba(22, 18, 16, 0.72);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; flex-wrap: wrap;
+}
+.wordmark {
+  font-family: var(--serif);
+  font-size: 1.3rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ink); text-decoration: none; white-space: nowrap;
+}
+.wordmark .thin { color: var(--brass); }
+.site-nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+.site-nav a {
+  color: var(--ink-soft); text-decoration: none;
+  font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 0.25rem 0; border-bottom: 1px solid transparent;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"] {
+  color: var(--brass-bright); border-bottom-color: var(--brass);
+}
+
+/* ---------- hero ---------- */
+.hero { text-align: center; padding: 2rem 0 2rem; }
+.kicker {
+  font-size: 0.8rem; letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--brass); margin: 0 0 1.1rem;
+}
+.hero h1 {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(2.6rem, 8vw, 4.6rem);
+  letter-spacing: 0.14em; text-transform: uppercase;
+  line-height: 1.08; margin: 0;
+  background: linear-gradient(180deg, #f7ecd2, var(--brass-bright) 55%, var(--brass));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.rule {
+  width: 7rem; height: 1px; margin: 1.8rem auto;
+  background: linear-gradient(90deg, transparent, var(--brass), transparent);
+  position: relative;
+}
+.rule::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: 7px; height: 7px; transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--brass);
+}
+.hero .lede {
+  max-width: 42rem; margin: 0 auto; color: var(--ink-soft);
+  font-size: 1.15rem;
+}
+.hero .lede strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- label family ---------- */
+.family { padding: 1rem 0 4.5rem; }
+.family h2, .section-title {
+  font-family: var(--serif); font-weight: 400; text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: 0.1em;
+  text-transform: uppercase; margin: 0 0 0.6rem;
+}
+.family .sub { text-align: center; color: var(--muted); margin: 0 auto 2.4rem; max-width: 36rem; }
+.cards {
+  display: grid; gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.card {
+  background: linear-gradient(180deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line-soft); border-radius: 10px;
+  padding: 1.6rem 1.5rem 1.4rem;
+  display: flex; flex-direction: column; gap: 0.55rem;
+  text-decoration: none; color: var(--ink);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.card:hover { border-color: var(--line); transform: translateY(-2px); }
+.card .numeral {
+  font-family: var(--serif); color: var(--brass);
+  font-size: 0.85rem; letter-spacing: 0.3em;
+}
+.card h3 {
+  font-family: var(--serif); font-weight: 400; margin: 0;
+  font-size: 1.45rem; letter-spacing: 0.04em;
+}
+.card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; flex: 1; }
+.card .more {
+  margin-top: 0.7rem; font-size: 0.8rem; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--brass-bright);
+}
+.card .thumb {
+  border-radius: 6px; border: 1px solid var(--line-soft);
+  aspect-ratio: 16 / 10; object-fit: cover; width: 100%;
+}
+.card .motif {
+  height: 5.2rem; border-radius: 6px; border: 1px solid var(--line-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif); font-size: 2rem; color: var(--brass);
+  background:
+    radial-gradient(220px 90px at 50% 120%, rgba(201,164,92,0.22), transparent 70%),
+    linear-gradient(180deg, #2c2117, #1e1712);
+  letter-spacing: 0.1em;
+}
+
+/* ---------- subpages ---------- */
+.page-hero { text-align: center; padding: 3.6rem 0 2.2rem; }
+.page-hero h1 {
+  font-family: var(--serif); font-weight: 400; margin: 0;
+  font-size: clamp(2.1rem, 6.5vw, 3.4rem);
+  letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.12;
+}
+.page-hero .lede { max-width: 40rem; margin: 0 auto; color: var(--ink-soft); font-size: 1.1rem; }
+.content { max-width: 46rem; margin: 0 auto; padding: 0.5rem 0 4rem; }
+.content h2 {
+  font-family: var(--serif); font-weight: 400; font-size: 1.5rem;
+  letter-spacing: 0.05em; margin: 2.4rem 0 0.7rem; color: var(--ink);
+}
+.content p { color: var(--ink-soft); margin: 0 0 1rem; }
+.content p strong, .content li strong { color: var(--ink); }
+.content ul { color: var(--ink-soft); padding-left: 1.3rem; margin: 0 0 1rem; }
+.content li { margin-bottom: 0.4rem; }
+.content li::marker { color: var(--brass); }
+
+/* feature split (games) */
+.feature {
+  display: grid; gap: 2rem; align-items: center;
+  grid-template-columns: 1fr; padding: 1rem 0 2.5rem;
+}
+@media (min-width: 760px) {
+  .feature { grid-template-columns: 1.05fr 1fr; }
+}
+.feature .cover {
+  border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+}
+.feature h2 {
+  font-family: var(--serif); font-weight: 400; margin: 0 0 0.4rem;
+  font-size: clamp(1.9rem, 5vw, 2.6rem); letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.feature .tagline { color: var(--brass-bright); font-size: 1.08rem; margin: 0 0 1rem; }
+.feature p { color: var(--ink-soft); }
+.price-row { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; margin-top: 1.4rem; }
+.price { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); }
+.price small { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
+.btn {
+  display: inline-block; text-decoration: none;
+  background: linear-gradient(180deg, var(--brass-bright), var(--brass));
+  color: #241a0e; font-weight: 700; letter-spacing: 0.04em;
+  padding: 0.8rem 1.6rem; border-radius: 8px;
+  box-shadow: 0 10px 26px rgba(201,164,92,0.25);
+}
+.btn:hover { filter: brightness(1.06); }
+.shots {
+  display: grid; gap: 1rem; padding: 0.5rem 0 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+}
+.shots figure { margin: 0; }
+.shots img {
+  border: 1px solid var(--line-soft); border-radius: 10px;
+  aspect-ratio: 9 / 16; object-fit: cover; width: 100%;
+}
+.shots figcaption {
+  color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 0.5rem;
+}
+.fineprint {
+  color: var(--muted); font-size: 0.88rem; line-height: 1.6;
+  border-top: 1px solid var(--line-soft); padding-top: 1.2rem; margin-top: 2rem;
+}
+
+/* badge */
+.badge {
+  display: inline-block; font-size: 0.75rem; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--brass-bright);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 0.3rem 0.9rem; margin-bottom: 1rem;
+}
+
+/* policy */
+.policy .meta { color: var(--muted); margin-bottom: 2rem; }
+.policy .meta .app-name { color: var(--ink); font-weight: 600; }
+.policy .summary {
+  background: var(--surface); border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--brass); border-radius: 8px;
+  padding: 1.1rem 1.3rem; margin-bottom: 2.2rem;
+}
+.policy .summary strong {
+  display: block; font-size: 0.78rem; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--brass); margin-bottom: 0.35rem;
+}
+.policy .summary p { margin: 0; }
+.policy h2 {
+  border-top: 1px solid var(--line-soft); padding-top: 1.6rem;
+}
+.policy section:first-of-type h2 { border-top: none; padding-top: 0; margin-top: 0.5rem; }
+
+/* ---------- footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--line-soft);
+  background: rgba(0,0,0,0.25);
+  padding: 2.4rem 0 2.8rem; margin-top: 1rem;
+}
+.site-footer .wrap {
+  display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+}
+.site-footer .brand {
+  font-family: var(--serif); letter-spacing: 0.2em; text-transform: uppercase;
+  font-size: 1rem; margin: 0 0 0.4rem;
+}
+.site-footer p { color: var(--muted); margin: 0; font-size: 0.92rem; }
+.site-footer nav { display: flex; gap: 1.3rem; flex-wrap: wrap; align-content: flex-start; }
+.site-footer nav a {
+  color: var(--ink-soft); text-decoration: none; font-size: 0.85rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+}
+.site-footer nav a:hover { color: var(--brass-bright); }
+.copyright { width: 100%; border-top: 1px solid var(--line-soft); padding-top: 1.2rem; }
+
+@media (max-width: 560px) {
+  .site-header .wrap { justify-content: center; text-align: center; }
+  .site-nav { justify-content: center; gap: 1rem; }
+  .hero { padding-top: 3rem; }
+  .site-footer .wrap { flex-direction: column; }
+}
+
+/* Logos and covers */
+.logo-plate{background:#f7f2e7;border:1px solid #8a6d2f;border-radius:12px;padding:18px 22px;max-width:520px;margin:18px auto;text-align:center}
+.logo-plate img{max-width:100%;height:auto;display:block;margin:0 auto}
+.thumb-plate{display:block;background:#f7f2e7;border-radius:8px;padding:14px;margin-bottom:12px;text-align:center}
+.thumb-plate img{max-width:85%;height:auto}
+img.book-cover{display:block;max-width:min(420px,88%);height:auto;margin:20px auto;border:1px solid #8a6d2f;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+img.game-icon{width:52px;height:52px;border-radius:12px;vertical-align:-12px;margin-right:8px;border:1px solid #8a6d2f}
+
+/* Compact label tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;margin:8px auto 0}
+@media(min-width:760px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;border:1px solid #8a6d2f;border-radius:14px;padding:16px 12px 14px;background:rgba(255,255,255,.03);transition:transform .15s ease,border-color .15s ease}
+.tile:hover,.tile:focus{transform:translateY(-3px);border-color:#c9a45c}
+.tile-art{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.tile-type{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#3a2c1c,#161210);color:#c9a45c;font-family:Georgia,serif;font-size:2rem;letter-spacing:.08em}
+.tile-plate{display:flex;align-items:center;justify-content:center;background:#f7f2e7;padding:10px;box-sizing:border-box}
+.tile-plate img{max-width:92%;height:auto}
+.tile-name{font-family:Georgia,serif;font-size:1.15rem;color:#f0e6d2}
+.tile-sub{font-size:.85rem;color:#b8a888;margin-top:2px}
+/* Contact */
+.contact-email{font-size:clamp(1.2rem,5vw,1.7rem);margin:14px 0}
+.contact-email a{color:#c9a45c}
+.contact-list{list-style:none;padding:0;max-width:480px;margin:14px auto;text-align:left;line-height:2}
+.hero-logo{display:block;width:min(640px,100%);aspect-ratio:16/9;height:auto;margin:0 auto 1.25rem;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.55);background:#000}
+
+
+@media(max-width:640px){
+  .site-nav{flex-wrap:nowrap;gap:.85rem;justify-content:center}
+  .site-nav a{font-size:.72rem;letter-spacing:.14em;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Mayde <span class="thin">Films</span></a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="films.html">Films</a>
+      <a href="games.html" aria-current="page">Games</a>
+      <a href="books.html">Books</a>
+      <a href="studyroom.html">JLWStudyRoom</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero wrap">
+    <p class="kicker">The games label of Mayde Films LLC</p>
+    <h1>MaydeGames</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lede">Small, focused games you can pick up and play anywhere.</p>
+  </section>
+
+  <section class="feature wrap" aria-labelledby="cipher-heading">
+    <img class="cover" src="assets/cipher-summit-cover.png" alt="Cipher Summit cover art: a painted mountain with a winding road, a gatehouse in the foothills, and a citadel at the storm-lit summit" />
+    <div>
+      <span class="badge">Available now</span>
+      <h2 id="cipher-heading"><img class="game-icon" src="assets/cipher-summit-icon.png" alt="" /> Cipher Summit</h2>
+      <p class="tagline">The card battler for the CompTIA Security+ (SY0-801) exam.</p>
+      <p>
+        Climb the mountain. Beat five bosses. Earn your CompTIA Security+.
+        Cipher Summit turns the SY0-801 exam blueprint into a card game:
+        300 original practice questions across all five domains, weighted
+        the way the real exam weights them, including the new AI-threats
+        objective. Answer questions to deal damage, build streaks for combo
+        bonuses, and master every card three times to collect it in your
+        album. Clear all five gates to unlock the 90-question Final
+        Gauntlet, dealt in true exam proportions.
+      </p>
+      <p>
+        Leave mid-run whenever life happens. Your run saves and resumes on
+        the same card. Fully offline, no account, no ads, no subscription.
+        One price, and the game is yours.
+      </p>
+      <div class="price-row">
+        <span class="price">$4.99 <small>USD, one time</small></span>
+        <a class="btn" href="https://maydefilms.itch.io/cipher-summit">Get it on itch.io</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="shots-heading">
+    <h2 class="section-title" id="shots-heading">The Climb</h2>
+    <div class="shots">
+      <figure>
+        <img src="assets/cipher-summit-mountain.jpg" alt="The painted mountain map of Cipher Summit, with level markers along a winding road" loading="lazy" />
+        <figcaption>Five gates up one mountain</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/cipher-summit-battle.jpg" alt="A Cipher Summit battle screen after a correct answer, the boss health bar dropping" loading="lazy" />
+        <figcaption>Correct answers deal damage</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/cipher-summit-album.jpg" alt="The Cipher Summit collection album, cards kept in nine-pocket pages" loading="lazy" />
+        <figcaption>Master cards into your album</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="content wrap">
+    <h2>Built for the real exam</h2>
+    <ul>
+      <li><strong>300 original questions</strong> covering all 27 SY0-801 objectives, each with an explanation.</li>
+      <li><strong>Exam-weighted gates:</strong> clear targets follow the official domain weights, so your study time lands where the points are.</li>
+      <li><strong>Mastery, not memorization:</strong> a card joins your collection after three correct answers, spaced across runs.</li>
+      <li><strong>Flashcard review</strong> for quiet study, and the Final Gauntlet for a full 90-question dress rehearsal.</li>
+      <li><strong>Private by design:</strong> no account, no tracking, no network access. See the <a href="privacy.html">privacy policy</a>.</li>
+    </ul>
+    <p class="fineprint">
+      Cipher Summit is an independent study game published by MaydeGames, a
+      label of Mayde Films LLC. It is not affiliated with or endorsed by
+      CompTIA. CompTIA Security+ is a trademark of CompTIA, Inc. All
+      practice questions are original and written to the public SY0-801 exam
+      objectives. They are not actual exam questions.
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="brand">Mayde Films LLC</p>
+      <p>Films &middot; MaydeGames &middot; MaydeBooks &middot; JLWStudyRoom</p>
+      <p>Contact: <a href="mailto:support@maydefilms.com">support@maydefilms.com</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="films.html">Films</a>
+      <a href="games.html">Games</a>
+      <a href="books.html">Books</a>
+      <a href="studyroom.html">JLWStudyRoom</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p class="copyright">&copy; 2026 Mayde Films LLC. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
