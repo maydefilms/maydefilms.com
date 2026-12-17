@@ -295,6 +295,40 @@ img.game-icon{width:52px;height:52px;border-radius:12px;vertical-align:-12px;mar
   .site-nav{flex-wrap:nowrap;gap:.85rem;justify-content:center}
   .site-nav a{font-size:.72rem;letter-spacing:.14em;white-space:nowrap}
 }
+
+
+/* JLWStudyRoom theme — clean card stock white, bold black, marker yellow */
+:root{
+  --bg:#f7f7f4; --bg-2:#ffffff; --surface:#ffffff; --surface-2:#f0efe9;
+  --ink:#141414; --ink-soft:#3d3d3d; --muted:#6f6f68;
+  --brass:#d99a06; --brass-bright:#b97e04;
+  --line:rgba(20,20,20,.28); --line-soft:rgba(20,20,20,.14);
+}
+body{background:
+  radial-gradient(900px 420px at 50% -160px, rgba(242,183,5,.28), transparent 65%),
+  linear-gradient(180deg,#fffdf4 0,#f7f7f4 360px);color:var(--ink)}
+.site-header{background:rgba(255,255,255,.92);border-bottom:3px solid #141414}
+.wordmark{color:#141414}
+.wordmark .thin{color:var(--brass-bright)}
+.site-nav a{color:#3d3d3d}
+.site-nav a:hover,.site-nav a[aria-current="page"]{color:#141414;border-bottom:3px solid #f2b705}
+.kicker{color:var(--brass-bright)}
+.page-hero h1{color:#141414}
+.page-hero .lede{color:var(--ink-soft)}
+.rule{background:linear-gradient(90deg,transparent,#f2b705,transparent);height:3px}
+.rule::after{background:#141414}
+.logo-plate{background:#ffffff;border:2px solid #141414;box-shadow:8px 8px 0 rgba(242,183,5,.85)}
+.content h2{color:#141414}
+.content p{color:var(--ink-soft)}
+.content p strong,.content li strong{color:#141414;background:linear-gradient(transparent 62%,rgba(242,183,5,.55) 62%)}
+.content a{color:#b97e04}
+.content li::marker{color:#d99a06}
+.site-footer{background:#141414;border-top:4px solid #f2b705}
+.site-footer .brand{color:#ffffff}
+.site-footer p{color:#cfcfc8}
+.site-footer nav a{color:#e8e8e0}
+.site-footer nav a:hover{color:#f2b705}
+.copyright{border-top:1px solid rgba(255,255,255,.2)}
 </style>
 </head>
 <body>
